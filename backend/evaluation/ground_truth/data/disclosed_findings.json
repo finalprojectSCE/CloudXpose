@@ -1,0 +1,242 @@
+[
+  {
+    "bucket_name": "accenture-client-data",
+    "target_domain": "accenture.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/cloud-leak-accenture",
+    "disclosed_at": "2017-10-10",
+    "description": "Accenture exposed at least four cloud servers tied to enterprise-wide configuration."
+  },
+  {
+    "bucket_name": "attsynaptic",
+    "target_domain": "att.com",
+    "severity": "HIGH",
+    "source": "https://www.kromtech.com/blog/security-center/att-exposes-logs",
+    "disclosed_at": "2017-05-03",
+    "description": "AT&T backup of internal synaptic data exposed."
+  },
+  {
+    "bucket_name": "capgemini-ml-training",
+    "target_domain": "capgemini.com",
+    "severity": "HIGH",
+    "source": "https://hackerone.com/reports/309186",
+    "disclosed_at": "2018-03-14",
+    "description": "Capgemini ML training bucket permitted anonymous ListBucket."
+  },
+  {
+    "bucket_name": "deepRootAnalytics",
+    "target_domain": "deeprootanalytics.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/the-rnc-files",
+    "disclosed_at": "2017-06-19",
+    "description": "198M US voter records exposed via misconfigured Deep Root Analytics S3 bucket."
+  },
+  {
+    "bucket_name": "dow-jones-2017",
+    "target_domain": "dowjones.com",
+    "severity": "HIGH",
+    "source": "https://www.upguard.com/breaches/cloud-leak-dow-jones",
+    "disclosed_at": "2017-07-17",
+    "description": "2.2M Dow Jones customer records exposed."
+  },
+  {
+    "bucket_name": "fedex-bongo-intl",
+    "target_domain": "fedex.com",
+    "severity": "HIGH",
+    "source": "https://www.kromtech.com/blog/security-center/fedex-data-leak",
+    "disclosed_at": "2018-02-15",
+    "description": "Bongo International (FedEx subsidiary) scanned ID docs exposed on S3."
+  },
+  {
+    "bucket_name": "godaddy-hosting-configs",
+    "target_domain": "godaddy.com",
+    "severity": "HIGH",
+    "source": "https://www.upguard.com/breaches/cloud-leak-godaddy",
+    "disclosed_at": "2018-08-09",
+    "description": "GoDaddy AWS hosting infra configurations leaked."
+  },
+  {
+    "bucket_name": "groupon-bucket",
+    "target_domain": "groupon.com",
+    "severity": "MEDIUM",
+    "source": "https://hackerone.com/reports/257391",
+    "disclosed_at": "2017-09-12",
+    "description": "Groupon public S3 bucket with ListBucket ACL."
+  },
+  {
+    "bucket_name": "imperva-customer-db",
+    "target_domain": "imperva.com",
+    "severity": "CRITICAL",
+    "source": "https://www.imperva.com/blog/ceoblog/",
+    "disclosed_at": "2019-08-27",
+    "description": "Imperva Incapsula customer records exposed via misconfigured S3."
+  },
+  {
+    "bucket_name": "india-booz-allen",
+    "target_domain": "boozallen.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/cloud-leak-booz-allen",
+    "disclosed_at": "2017-05-24",
+    "description": "Booz Allen Hamilton exposed classified-adjacent NGA data."
+  },
+  {
+    "bucket_name": "localblox-profiles",
+    "target_domain": "localblox.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/cloud-leak-localblox",
+    "disclosed_at": "2018-04-18",
+    "description": "48M scraped profiles exposed in open LocalBlox S3 bucket."
+  },
+  {
+    "bucket_name": "mercedes-benz-data",
+    "target_domain": "mercedes-benz.com",
+    "severity": "HIGH",
+    "source": "https://hackerone.com/reports/541169",
+    "disclosed_at": "2019-05-20",
+    "description": "Mercedes-Benz S3 bucket holding internal documents."
+  },
+  {
+    "bucket_name": "netflix-preview-cdn",
+    "target_domain": "netflix.com",
+    "severity": "MEDIUM",
+    "source": "https://hackerone.com/reports/351756",
+    "disclosed_at": "2018-05-10",
+    "description": "Netflix preview CDN bucket listable (no sensitive content)."
+  },
+  {
+    "bucket_name": "nice-systems-analytics",
+    "target_domain": "nice.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/verizon-cloud-leak",
+    "disclosed_at": "2017-07-12",
+    "description": "Verizon partner NICE Systems exposed 6M customer records."
+  },
+  {
+    "bucket_name": "panera-loyalty",
+    "target_domain": "panerabread.com",
+    "severity": "HIGH",
+    "source": "https://krebsonsecurity.com/2018/04/panerabread-com-leaks-millions-of-customer-records/",
+    "disclosed_at": "2018-04-02",
+    "description": "Panera Bread loyalty program data exposed."
+  },
+  {
+    "bucket_name": "pocket-io-feeds",
+    "target_domain": "getpocket.com",
+    "severity": "LOW",
+    "source": "https://hackerone.com/reports/187142",
+    "disclosed_at": "2016-12-01",
+    "description": "Pocket bucket with public read on user feed snapshots (anonymized)."
+  },
+  {
+    "bucket_name": "republican-nc",
+    "target_domain": "gop.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/the-rnc-files",
+    "disclosed_at": "2017-06-19",
+    "description": "RNC contractor exposed 198M voter records."
+  },
+  {
+    "bucket_name": "shopify-apps-stage",
+    "target_domain": "shopify.com",
+    "severity": "MEDIUM",
+    "source": "https://hackerone.com/reports/341876",
+    "disclosed_at": "2018-04-28",
+    "description": "Shopify staging bucket with public ListBucket."
+  },
+  {
+    "bucket_name": "sierra-wireless-fw",
+    "target_domain": "sierrawireless.com",
+    "severity": "HIGH",
+    "source": "https://hackerone.com/reports/402445",
+    "disclosed_at": "2018-11-11",
+    "description": "Sierra Wireless firmware bucket world-readable."
+  },
+  {
+    "bucket_name": "tesla-telemetry",
+    "target_domain": "tesla.com",
+    "severity": "CRITICAL",
+    "source": "https://redlock.io/blog/cryptojacking-tesla",
+    "disclosed_at": "2018-02-20",
+    "description": "Tesla S3 bucket used for crypto-mining after exposure."
+  },
+  {
+    "bucket_name": "time-warner-ext",
+    "target_domain": "timewarnercable.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/cloud-leak-bhw",
+    "disclosed_at": "2017-09-05",
+    "description": "4M Time Warner Cable customer records exposed via BHW partner."
+  },
+  {
+    "bucket_name": "uber-dev-internal",
+    "target_domain": "uber.com",
+    "severity": "CRITICAL",
+    "source": "https://www.bloomberg.com/news/articles/2017-11-21/uber-concealed-cyberattack",
+    "disclosed_at": "2017-11-21",
+    "description": "Uber data-of-57M breach via exposed GitHub-leaked credentials to S3."
+  },
+  {
+    "bucket_name": "us-army-intelligence",
+    "target_domain": "army.mil",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/cloud-leak-centcom",
+    "disclosed_at": "2017-11-17",
+    "description": "US Army INSCOM intelligence data exposed."
+  },
+  {
+    "bucket_name": "verizon-engineering",
+    "target_domain": "verizon.com",
+    "severity": "HIGH",
+    "source": "https://www.upguard.com/breaches/cloud-leak-verizon-engineering",
+    "disclosed_at": "2017-09-21",
+    "description": "Verizon engineering bucket with internal credentials."
+  },
+  {
+    "bucket_name": "viacom-master-ops",
+    "target_domain": "viacom.com",
+    "severity": "CRITICAL",
+    "source": "https://www.upguard.com/breaches/cloud-leak-viacom",
+    "disclosed_at": "2017-09-18",
+    "description": "Viacom master ops credentials and SSH keys exposed."
+  },
+  {
+    "bucket_name": "walmart-jet-marketing",
+    "target_domain": "walmart.com",
+    "severity": "MEDIUM",
+    "source": "https://hackerone.com/reports/364811",
+    "disclosed_at": "2018-06-04",
+    "description": "Walmart Jet marketing bucket publicly listable."
+  },
+  {
+    "bucket_name": "weightwatchers-ops",
+    "target_domain": "weightwatchers.com",
+    "severity": "HIGH",
+    "source": "https://www.kromtech.com/blog/security-center/weight-watchers",
+    "disclosed_at": "2018-04-25",
+    "description": "Weight Watchers production configuration S3 bucket exposed."
+  },
+  {
+    "bucket_name": "wpt-s3-public",
+    "target_domain": "worldpokertour.com",
+    "severity": "MEDIUM",
+    "source": "https://hackerone.com/reports/398129",
+    "disclosed_at": "2018-11-02",
+    "description": "World Poker Tour public bucket contained operational logs."
+  },
+  {
+    "bucket_name": "yahoo-jp-ad-media",
+    "target_domain": "yahoo.co.jp",
+    "severity": "MEDIUM",
+    "source": "https://hackerone.com/reports/306766",
+    "disclosed_at": "2018-01-20",
+    "description": "Yahoo! Japan ad media bucket with public ListBucket."
+  },
+  {
+    "bucket_name": "zillow-listing-backup",
+    "target_domain": "zillow.com",
+    "severity": "HIGH",
+    "source": "https://hackerone.com/reports/432897",
+    "disclosed_at": "2019-01-07",
+    "description": "Zillow listing backup bucket publicly accessible."
+  }
+]

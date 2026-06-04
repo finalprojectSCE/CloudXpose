@@ -1,0 +1,22 @@
+{
+  "name": "next-gen-cloud-scanner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next-Gen Cloud Vulnerability Scanner - Hybrid OSINT + GenAI",
+  "scripts": {
+    "start": "npm run kill-ports && concurrently -n \"BACKEND,FRONTEND\" -c \"cyan,magenta\" \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && py -3 -m uvicorn src.main:app --host 127.0.0.1 --port 8010",
+    "start:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install",
+    "setup": "npm run install:all && echo Please install Python dependencies: cd backend && py -3 -m pip install -r requirements.txt",
+    "build": "cd frontend && npm run build",
+    "kill-ports": "powershell -ExecutionPolicy Bypass -File scripts/kill-ports.ps1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

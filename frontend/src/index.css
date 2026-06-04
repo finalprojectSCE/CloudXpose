@@ -1,0 +1,83 @@
+body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: "Inter", sans-serif;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.terminal-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.terminal-scroll::-webkit-scrollbar-track {
+  background: #1e293b;
+}
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+.terminal-scroll::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Dashboard scrollbars — themed with the cyber palette.
+   Applied to the dashboard root so every overflow:auto child inherits it. */
+.dashboard-scroll,
+.dashboard-scroll * {
+  scrollbar-width: thin;
+  scrollbar-color: #10b981 #1e293b;
+}
+.dashboard-scroll ::-webkit-scrollbar,
+.dashboard-scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.dashboard-scroll ::-webkit-scrollbar-track,
+.dashboard-scroll::-webkit-scrollbar-track {
+  background: #0f172a;
+  border-left: 1px solid #1e293b;
+  border-radius: 6px;
+}
+.dashboard-scroll ::-webkit-scrollbar-thumb,
+.dashboard-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #10b981, #059669);
+  border: 2px solid #0f172a;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.35);
+}
+.dashboard-scroll ::-webkit-scrollbar-thumb:hover,
+.dashboard-scroll::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #34d399, #10b981);
+  box-shadow: inset 0 0 0 1px rgba(52, 211, 153, 0.6),
+    0 0 8px rgba(16, 185, 129, 0.45);
+}
+.dashboard-scroll ::-webkit-scrollbar-thumb:active,
+.dashboard-scroll::-webkit-scrollbar-thumb:active {
+  background: #10b981;
+}
+.dashboard-scroll ::-webkit-scrollbar-corner,
+.dashboard-scroll::-webkit-scrollbar-corner {
+  background: #0f172a;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease both;
+}
+
